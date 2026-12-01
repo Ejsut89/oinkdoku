@@ -29,6 +29,7 @@ footer{text-align:center;color:var(--soft);font-size:14px;margin-top:28px}
     <img src="icon.png" alt="Oinkdoku app icon">
     <h1>Oinkdoku</h1>
     <p class="tag">Cozy pig logic puzzles for iPhone and iPad</p>
+    <a class="btn" style="margin-top:16px" href="https://apps.apple.com/app/id6836027795">Get it free on the App Store</a>
   </div>
 
   <div class="card">
@@ -47,21 +48,11 @@ footer{text-align:center;color:var(--soft);font-size:14px;margin-top:28px}
   <div class="card">
     <h2>Contact &amp; bug reports</h2>
     <p>Found a bug or have an idea? Let us know. We read everything.</p>
-    <a class="btn" id="contact" href="#">Send feedback</a>
+    <a class="btn" href="mailto:oinkdoku@gmail.com?subject=Oinkdoku%20feedback">Send feedback</a>
+    <p style="margin-top:14px">Or email <a href="mailto:oinkdoku@gmail.com">oinkdoku@gmail.com</a></p>
   </div>
 
   <footer><a href="privacy-policy.html">Privacy Policy</a> · Purchases are handled by Apple. Optional reward videos by Google AdMob.</footer>
 </main>
-<script>
-// Points the feedback button at this repository's GitHub Issues page,
-// worked out from the GitHub Pages address (username.github.io/repo).
-(function(){
-  var host=location.hostname,parts=location.pathname.split('/').filter(Boolean),a=document.getElementById('contact');
-  if(/\.github\.io$/.test(host)){
-    var user=host.replace('.github.io',''),repo=parts[0]||host;
-    a.href='https://github.com/'+user+'/'+repo+'/issues/new';
-  }
-})();
-</script>
 </body>
 </html>
